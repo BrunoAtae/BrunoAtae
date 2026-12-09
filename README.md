@@ -62,7 +62,7 @@ Flutter · Claude
 💼 [linkedin.com/in/brunoatae](https://www.linkedin.com/in/brunoatae/)
 
 <details>
-<summary>🇺🇸 In English</summary>
+<summary>🌎 In English</summary>
 
 <br>
 
